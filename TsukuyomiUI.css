@@ -182,7 +182,7 @@ button { cursor: pointer; }
     width: var(--w, auto);
     height: var(--h, auto);
 }
-
+.hide{display:none !important;}
 /* 面板 pan：通用块级容器，默认有尺寸，能立刻看到
    用法：
      <div class="pan bg"></div>                                    默认流式：占满父宽
